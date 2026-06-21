@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Caja Huancayo</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="es">
+
+<body>
+    <div class="banner">
+    <img src="logo.png" alt="Caja Huancayo">
+</div>
+
+
+
+
+    <main>
+
+        
+
+            <div class="container">
+
+    <div class="sidebar">
+        <h2>🏦 Caja Huancayo</h2>
+
+        <a href="index.html"><i class="fas fa-home"></i> Inicio</a>
+        <a href="cuentas.html"><i class="fas fa-wallet"></i> Cuentas</a>
+        <a href="movimientos.html"><i class="fas fa-exchange-alt"></i> Movimientos</a>
+        <a href="tarjeta.html"><i class="fas fa-credit-card"></i> Tarjetas</a>
+        <a href="configuracion.html"><i class="fas fa-cog"></i> Configuración</a>
+    </div>
+<div class="configuracion">
+
+    <h2>⚙️ Configuración de Cuenta</h2>
+
+    <div class="config-card">
+        <label>Nombre Completo</label>
+        <input type="text" value="Gilary Mendez">
+    </div>
+
+    <div class="config-card">
+        <label>Correo Electrónico</label>
+        <input type="email" value="gilary@email.com">
+    </div>
+
+    <div class="config-card">
+        <label>Número de Celular</label>
+        <input type="text" value="+51 999 999 999">
+    </div>
+
+    <div class="config-card">
+        <label>Cambiar Contraseña</label>
+        <input type="password" placeholder="Nueva contraseña">
+    </div>
+
+    <div class="opciones">
+
+        <div class="opcion">
+            <span>🔔 Notificaciones</span>
+            <input type="checkbox" checked>
+        </div>
+
+        <div class="opcion">
+            <span>🌙 Modo Oscuro</span>
+            <input type="checkbox">
+        </div>
+
+        <div class="opcion">
+            <span>🔒 Verificación en 2 pasos</span>
+            <input type="checkbox" checked>
+        </div>
+
+    </div>
+
+    <button class="btn-guardar">
+        Guardar Cambios
+    </button>
+
+</div>
+
+        </div>
+            
+        <style>
+*   
+    .configuracion{
+    margin-top:30px;
+    padding:30px;
+    border-radius:25px;
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(10px);
+}
+
+.configuracion h2{
+    color:#38bdf8;
+    margin-bottom:25px;
+}
+
+.config-card{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:18px;
+}
+
+.config-card label{
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+.config-card input{
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#1e293b;
+    color:white;
+    outline:none;
+}
+
+.opciones{
+    margin-top:20px;
+}
+
+.opcion{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#1e293b;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:10px;
+}
+
+.btn-guardar{
+    width:100%;
+    margin-top:20px;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    font-size:16px;
+    color:white;
+    cursor:pointer;
+    background:linear-gradient(135deg,#ef4444,#dc2626);
+    transition:.3s;
+}
+
+.btn-guardar:hover{
+    transform:scale(1.02);
+}
+        </style>
+    </main>
+    
+</div>
+
+</body>
+</html>

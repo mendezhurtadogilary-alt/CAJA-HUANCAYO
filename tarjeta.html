@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Caja Huancayo</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<link rel="stylesheet" href="index.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<body>
+    <div class="banner">
+     <img src="logo.png" alt="Caja Huancayo">
+</div>
+
+
+<div class="container">
+
+    <div class="sidebar">
+        <h2>🏦 Caja Huancayo</h2>
+
+        <a href="index.html"><i class="fas fa-home"></i> Inicio</a>
+        <a href="cuentas.html"><i class="fas fa-wallet"></i> Cuentas</a>
+        <a href="movimientos.html"><i class="fas fa-exchange-alt"></i> Movimientos</a>
+        <a href="tarjeta.html"><i class="fas fa-credit-card"></i> Tarjetas</a>
+        <a href="configuracion.html"><i class="fas fa-cog"></i> Configuración</a>
+    </div>
+
+    <main>
+
+        <div class="welcome">
+            <h1>Hola, Gilary 👋</h1>
+            <p>Bienvenido a tu banca digital</p>
+        </div>
+
+        <div class="cards">
+
+            <div class="saldo-card">
+                <span>Saldo Disponible</span>
+                <h2>S/ 25,480.90</h2>
+            </div>
+
+            <div class="mini-card ingreso">
+                <h3>Ingresos</h3>
+                <p>+ S/ 12,300</p>
+            </div>
+
+            <div class="mini-card gasto">
+                <h3>Gastos</h3>
+                <p>- S/ 4,850</p>
+            </div>
+
+        </div>
+
+        <div class="credit-card">
+
+            <div class="chip"></div>
+
+            <h3>VISA HUANCAYO</h3>
+
+            <h2>**** **** **** 4589</h2>
+
+            <div class="footer-card">
+                <span>Gilary Mendez</span>
+                <span>12/30</span>
+            </div>
+
+        </div>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tarjetas Bancarias</title>
+
+
+
+</head>
+
+<body>
+
+<!-- TARJETA 1 -->
+<div class="tarjeta azul">
+
+    <div class="chip"></div>
+    <div class="logo">VISA</div>
+
+    <div class="numero">
+        4589 1234 5678 9012
+    </div>
+
+    <div class="info">
+        <div>
+            <small>Titular</small><br>
+            Gilary Mendez
+        </div>
+
+        <div>
+            <small>Vence</small><br>
+            12/30
+        </div>
+    </div>
+
+</div>
+
+<!-- TARJETA 2 -->
+<div class="tarjeta roja">
+
+    <div class="chip"></div>
+    <div class="logo">MASTERCARD</div>
+
+    <div class="numero">
+        9876 5432 1098 7654
+    </div>
+
+    <div class="info">
+        <div>
+            <small>Titular</small><br>
+            Gilary Mendez
+        </div>
+
+        <div>
+            <small>Vence</small><br>
+            08/29
+        </div>
+    </div>
+
+</div>
+
+<!-- TARJETA 3 -->
+<div class="tarjeta morada">
+
+    <div class="chip"></div>
+    <div class="logo">DEBITO</div>
+
+    <div class="numero">
+        1111 2222 3333 4444
+    </div>
+
+    <div class="info">
+        <div>
+            <small>Titular</small><br>
+            Gilary Mendez
+        </div>
+
+        <div>
+            <small>Vence</small><br>
+            05/28
+        </div>
+    </div>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0f172a;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+/* TARJETA */
+.tarjeta{
+    width:380px;
+    height:220px;
+    border-radius:20px;
+    padding:25px;
+    color:white;
+    position:relative;
+    box-shadow:0 10px 25px rgba(0,0,0,.5);
+    transition:0.3s;
+    overflow:hidden;
+}
+
+.tarjeta:hover{
+    transform:scale(1.05);
+}
+
+/* EFECTO DE FONDO */
+.tarjeta::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.2);
+}
+
+/* CHIP */
+.chip{
+    width:60px;
+    height:45px;
+    background:gold;
+    border-radius:8px;
+    position:relative;
+    z-index:1;
+}
+
+/* LOGO */
+.logo{
+    position:absolute;
+    top:20px;
+    right:25px;
+    font-size:22px;
+    font-weight:bold;
+    z-index:1;
+}
+
+/* NUMERO */
+.numero{
+    margin-top:40px;
+    font-size:22px;
+    letter-spacing:4px;
+    position:relative;
+    z-index:1;
+}
+
+/* INFO */
+.info{
+    display:flex;
+    justify-content:space-between;
+    margin-top:40px;
+    position:relative;
+    z-index:1;
+}
+
+/* COLORES TARJETAS */
+.azul{
+    background:linear-gradient(135deg,#2563eb,#06b6d4);
+}
+
+.roja{
+    background:linear-gradient(135deg,#dc2626,#f97316);
+}
+
+.morada{
+    background:linear-gradient(135deg,#7c3aed,#ec4899);
+}
+</style>
+</div>
+
+</body>
+</html>
+       
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>
